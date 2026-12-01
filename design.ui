@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect><x>0</x><y>0</y><width>400</width><height>500</height></rect>
+  </property>
+  <property name="windowTitle"><string>Калькулятор заказа</string></property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item><widget class="QLabel" name="label"><property name="text"><string>Оформление заказа пиццы</string></property></widget></item>
+   <item><widget class="Line" name="line"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+   <item><widget class="QLabel" name="label_2"><property name="text"><string>Ваше имя:</string></property></widget></item>
+   <item><widget class="QLineEdit" name="lineEdit"/></item>
+   <item><widget class="QLabel" name="label_3"><property name="text"><string>Количество штук:</string></property></widget></item>
+   <item><widget class="QLineEdit" name="lineEdit_2"/></item>
+   <item><widget class="QLabel" name="label_4"><property name="text"><string>Скидка (%):</string></property></widget></item>
+   <item><widget class="QLineEdit" name="lineEdit_3"/></item>
+   <item><widget class="QRadioButton" name="radioButton"><property name="text"><string>Маленькая (300 руб.)</string></property><property name="checked"><bool>true</bool></property></widget></item>
+   <item><widget class="QRadioButton" name="radioButton_2"><property name="text"><string>Большая (500 руб.)</string></property></widget></item>
+   <item><widget class="QCheckBox" name="checkBox"><property name="text"><string>Добавить сыр (+50 руб./шт.)</string></property></widget></item>
+   <item><widget class="QCheckBox" name="checkBox_2"><property name="text"><string>Доставка (+150 руб.)</string></property></widget></item>
+   <item><widget class="Line" name="line_2"><property name="orientation"><enum>Qt::Horizontal</enum></property></widget></item>
+   <item><widget class="QLabel" name="label_5"><property name="text"><string>Итог: 0 руб.</string></property></widget></item>
+   <item><widget class="QPushButton" name="pushButton"><property name="text"><string>Посчитать</string></property></widget></item>
+   <item><widget class="QPushButton" name="pushButton_2"><property name="text"><string>Очистить</string></property></widget></item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
